@@ -1,2 +1,1 @@
-# rimora-vision
-A custom computer vision model for garment recognition and personalized sewing pattern generation using deep learning and PyTorch.
+A custom AI model for garment recognition and automated sewing pattern generation from fashion images using Computer Vision, Deep Learning, and PyTorch.
