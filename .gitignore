@@ -221,3 +221,46 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# RIMora Vision - AI project configuration
+# ==========================================
+
+# Raw datasets
+/data/raw/**
+!/data/raw/.gitkeep
+
+# Processed datasets
+/data/processed/**
+!/data/processed/.gitkeep
+
+# Dataset annotations
+/data/annotations/**
+!/data/annotations/.gitkeep
+
+# Dataset splits
+/data/splits/**
+!/data/splits/.gitkeep
+
+# Pretrained AI models
+/models/pretrained/**
+!/models/pretrained/.gitkeep
+
+# Training checkpoints
+/models/checkpoints/**
+!/models/checkpoints/.gitkeep
+
+# Trained AI models
+/models/trained/**
+!/models/trained/.gitkeep
+
+# Generated outputs
+/outputs/**
+!/outputs/.gitkeep
+
+# AI model weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
